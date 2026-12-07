@@ -6,9 +6,9 @@ const CounterButtons = () => {
 
     return (
         <div>
-            <button onClick={() => dispatch({type: 'INCREMENT'})}>Increment</button>
-            <button onClick={() => dispatch({type: 'DECREMENT'})}>Decrement</button>
-            <button onClick={() => dispatch({type: 'RESET'})}>Reset</button>
+            <button onClick={() => dispatch({type: 'INCREMENT'})}>Increment</button><br/>
+            <button onClick={() => dispatch({type: 'DECREMENT'})}>Decrement</button><br/>
+            <button onClick={() => dispatch({type: 'RESET'})}>Reset</button><br/>
         </div>
     );
 }
