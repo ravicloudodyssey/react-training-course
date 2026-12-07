@@ -1,6 +1,6 @@
 import "./App.css";
 import "./Counter.css"
-import { CounterProvider } from "./context/CounterContext";
+// import { CounterProvider } from "./context/CounterContext";
 // import Header from "./components/Header";
 // import ProductList from "./components/ProductList";
 // import OrderDetail from "./components/OrderDetail";
@@ -8,9 +8,10 @@ import { CounterProvider } from "./context/CounterContext";
 // import Party from "./components/Party";
 // import Footer from "./components/Footer";
 // import Todo from "./pages/Todo";
-import CounterControls from "./components/CounterControls";
-import CounterDisplay from "./components/CounterDisplay";
-import CounterInfo from "./components/CounterInfo";
+// import CounterControls from "./components/CounterControls";
+// import CounterDisplay from "./components/CounterDisplay";
+// import CounterInfo from "./components/CounterInfo";
+import OTPVerification from "./components/OTPVerification";   
 
 
 // importing all the components we created in the components folder to use in the app.jsx file
@@ -111,15 +112,21 @@ function App() {
            />
 
       </div> */}
-  
-      <CounterProvider>           
+
+      {/* <CounterProvider>
         <div className="counter-container">
           <h1>Counter Application with Context API</h1>
           <CounterDisplay />
-          <CounterControls />           {/* Context providers - with child components */}
+          <CounterControls />
           <CounterInfo />
         </div>
-      </CounterProvider>        
+      </CounterProvider> */}
+
+      {/* Context providers - with child components */}
+
+      {/* <OTPVerification /> */}
+
+      <OTPVerification />
 
       {/* adding footer component */}
 

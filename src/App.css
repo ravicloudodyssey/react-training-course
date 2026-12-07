@@ -306,146 +306,244 @@ body {
 
 /* Main Container */
 .todo-main-container {
-    width: 90%;
-    max-width: 750px;
-    margin: 60px auto;
-    padding: 35px;
-    background: #18181b;
-    border: 1px solid #27272a;
-    border-radius: 20px;
+  width: 90%;
+  max-width: 750px;
+  margin: 60px auto;
+  padding: 35px;
+  background: #18181b;
+  border: 1px solid #27272a;
+  border-radius: 20px;
 }
 
 .todo-main-container h1 {
-    font-size: 32px;
-    font-weight: 700;
-    text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  text-align: center;
 }
 
-.todo-main-container > p {
-    text-align: center;
-    color: #a1a1aa;
-    margin-top: 8px;
-    margin-bottom: 30px;
-    font-size: 14px;
+.todo-main-container>p {
+  text-align: center;
+  color: #a1a1aa;
+  margin-top: 8px;
+  margin-bottom: 30px;
+  font-size: 14px;
 }
 
 /* input box  */
 .todo-input {
-    display: flex;
-    gap: 12px;
-    margin-bottom: 35px;
+  display: flex;
+  gap: 12px;
+  margin-bottom: 35px;
 }
 
 .todo-input input {
-    flex: 1;
-    padding: 14px 16px;
-    background: #27272a;
-    border: 1px solid #3f3f46;
-    border-radius: 10px;
-    color: white;
-    font-size: 15px;
+  flex: 1;
+  padding: 14px 16px;
+  background: #27272a;
+  border: 1px solid #3f3f46;
+  border-radius: 10px;
+  color: white;
+  font-size: 15px;
 }
 
 .todo-input input:focus {
-    border-color: #8b5cf6;
+  border-color: #8b5cf6;
 }
 
 .todo-input input::placeholder {
-    color: #71717a;
+  color: #71717a;
 }
 
 .todo-input button {
-    padding: 14px 22px;
-    background-color: #7c3aed;
-    color: white;
-    border: none;
-    border-radius: 10px;
-    font-size: 14px;
-    font-weight: 600;
-    cursor: pointer;
+  padding: 14px 22px;
+  background-color: #7c3aed;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
 }
 
 .todo-main-container h2 {
-    font-size: 19px;
-    color: #e4e4e7;
-    margin-bottom: 20px;
+  font-size: 19px;
+  color: #e4e4e7;
+  margin-bottom: 20px;
 }
 
 /* task List table */
 .task-list {
-    background: #202024;
-    border: 1px solid #303036;
-    border-radius: 12px;
-    overflow: hidden;
+  background: #202024;
+  border: 1px solid #303036;
+  border-radius: 12px;
+  overflow: hidden;
 }
 
 .task-head {
-    display: grid;
-    grid-template-columns: 80px 1fr 90px;
-    align-items: center;
-    padding: 15px 18px;
-    background: #27272a;
-    border-bottom: 1px solid #3f3f46;
+  display: grid;
+  grid-template-columns: 80px 1fr 90px;
+  align-items: center;
+  padding: 15px 18px;
+  background: #27272a;
+  border-bottom: 1px solid #3f3f46;
 }
 
 .task-head h3 {
-    font-size: 13px;
-    color: #a78bfa;
-    font-weight: 600;
+  font-size: 13px;
+  color: #a78bfa;
+  font-weight: 600;
 }
 
 .task-items {
-    display: grid;
-    grid-template-columns: 80px 1fr 90px;
-    align-items: center;
-    gap: 10px;
-    padding: 15px 18px;
-    border-bottom: 1px solid #303036;
+  display: grid;
+  grid-template-columns: 80px 1fr 90px;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 18px;
+  border-bottom: 1px solid #303036;
 }
 
 .task-items input[type="checkbox"] {
-    width: 18px;
-    height: 18px;
-    accent-color: #8b5cf6;
-    cursor: pointer;
+  width: 18px;
+  height: 18px;
+  accent-color: #8b5cf6;
+  cursor: pointer;
 }
 
 .task-items p {
-    font-size: 14px;
-    color: #e4e4e7;
+  font-size: 14px;
+  color: #e4e4e7;
 }
 
 .task-items button {
-    padding: 8px 12px;
-    background: rgba(239, 68, 68, 0.12);
-    color: #f87171;
-    border: 1px solid rgba(239, 68, 68, 0.25);
-    border-radius: 7px;
-    font-size: 12px;
-    font-weight: 600;
-    cursor: pointer;
+  padding: 8px 12px;
+  background: rgba(239, 68, 68, 0.12);
+  color: #f87171;
+  border: 1px solid rgba(239, 68, 68, 0.25);
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
 }
 
 .task-items button:hover {
-    background: #ef4444;
-    color: white;
+  background: #ef4444;
+  color: white;
 }
 
 /* to do Stats */
 .todo-stats {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 12px;
-    margin-top: 25px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 25px;
 }
 
 .todo-stats p {
-    padding: 16px 10px;
-    text-align: center;
-    background: #27272a;
-    border: 1px solid #3f3f46;
-    border-radius: 10px;
-    color: #c4b5fd;
-    font-size: 13px;
-    font-weight: 600;
+  padding: 16px 10px;
+  text-align: center;
+  background: #27272a;
+  border: 1px solid #3f3f46;
+  border-radius: 10px;
+  color: #c4b5fd;
+  font-size: 13px;
+  font-weight: 600;
 }
+
+/* Main page */
+.otp-verification {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: #09090b;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+/* Heading section */
+.otp-container {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.otp-container h2 {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.otp-container p {
+  color: #a1a1aa;
+  font-size: 14px;
+}
+
+/* OTP input boxes */
+.otp-inputs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.otp-inputs input {
+  width: 52px;
+  height: 58px;
+  border: 1px solid #3f3f46;
+  border-radius: 12px;
+  background: #18181b;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 600;
+  text-align: center;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.otp-inputs input:focus {
+  border-color: #8b5cf6;
+  box-shadow: 0 0 12px rgba(139, 92, 246, 0.4);
+}
+
+/* Buttons */
+.otp-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.otp-actions button {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.verify-btn {
+  background: #7c3aed;
+  color: #ffffff;
+}
+
+.verify-btn:hover:not(:disabled) {
+  background: #6d28d9;
+  transform: translateY(-2px);
+}
+
+.verify-btn:disabled {
+  background: #3f3f46;
+  color: #a1a1aa;
+  cursor: not-allowed;
+}
+
+.reset-btn {
+  background: #27272a;
+  color: #ffffff;
+}
+
+.reset-btn:hover {
+  background: #3f3f46;
+}
+
