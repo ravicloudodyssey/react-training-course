@@ -1,5 +1,6 @@
 import "./App.css";
 import "./Counter.css"
+import { useState, useEffect } from "react";
 // import { CounterProvider } from "./context/CounterContext";
 // import Header from "./components/Header";
 // import ProductList from "./components/ProductList";
@@ -11,7 +12,10 @@ import "./Counter.css"
 // import CounterControls from "./components/CounterControls";
 // import CounterDisplay from "./components/CounterDisplay";
 // import CounterInfo from "./components/CounterInfo";
-import OTPVerification from "./components/OTPVerification";   
+// import OTPVerification from "./components/OTPVerification";
+import SearchBar from "./components/SearchBar";
+import WeatherCard from "./components/WeatherCard";
+import WeatherDetails from "./components/WeatherDetails";
 
 
 // importing all the components we created in the components folder to use in the app.jsx file
@@ -71,6 +75,21 @@ function App() {
   //   PartyGuest: "Tim cook"
   // }
 
+
+  const [location, setLocation] = useState(null);
+  const [weather, setWeather] = useState(null);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState('');
+
+  useEffect(() => {
+    if (location) {
+      document.title = `Weather in ${location.name}`;
+    } 
+    else {
+      document.title = 'Weather Forecast';
+    }
+  }, [location]);
+
   return (
     <>
 
@@ -126,7 +145,35 @@ function App() {
 
       {/* <OTPVerification /> */}
 
-      <OTPVerification />
+      {/* <OTPVerification /> */}
+
+      <div className="weather-app">
+        <h1>Weather Forecast</h1>
+        <p className="subtitle">Discover the weather in your city</p>
+
+        <SearchBar
+          setLocation={setLocation}
+          setWeather={setWeather}
+          setLoading={setLoading}
+          setError={setError}
+          loading={loading}
+        />
+
+        {loading && <p>Fetching weather...</p>}
+
+        {error && <p className="error-message">{error}</p>}
+
+        {!loading && !error && weather &&(
+          <WeatherCard
+            weather={weather}
+            city={location?.name}
+          />
+        )}
+
+        <WeatherDetails 
+        weather={weather} />
+
+      </div>
 
       {/* adding footer component */}
 

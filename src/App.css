@@ -547,3 +547,124 @@ body {
   background: #3f3f46;
 }
 
+
+.weather-app {
+  width: 90%;
+  max-width: 650px;
+  margin: 50px auto;
+  padding: 30px;
+  text-align: center;
+  color: #ffffff;
+  background: linear-gradient(145deg, #172554, #111827);
+  border: 1px solid #334155;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+}
+
+.weather-app h1 {
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+
+.subtitle {
+  color: #cbd5e1;
+  margin-bottom: 25px;
+}
+
+/* Search section */
+.search-bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.search-bar input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 15px;
+  color: #ffffff;
+  background: #1e293b;
+  border: 1px solid #475569;
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+}
+
+.search-bar input:focus {
+  border-color: #60a5fa;
+  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.15);
+}
+
+.search-bar button {
+  padding: 12px 18px;
+  color: white;
+  background: #2563eb;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.search-bar button:hover {
+  background: #1d4ed8;
+}
+
+.search-bar button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Weather card */
+.weather-card {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+  padding: 25px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+}
+
+.weather-card h2 {
+  color: #bfdbfe;
+  margin-bottom: 15px;
+}
+
+.weather-card h1 {
+  margin: 10px 0;
+  font-size: 2.5rem;
+}
+
+/* Weather details */
+.weather-details {
+  margin-top: 20px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+}
+
+.weather-detailss {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.weather-details p {
+  margin: 5px 0;
+  color: #e2e8f0;
+  font-size: 14px;
+}
+
+.error-message {
+  color: #fca5a5;
+  margin: 15px 0;
+}
+
+.weather-app>p:not(.subtitle):not(.error-message) {
+  color: #93c5fd;
+}
