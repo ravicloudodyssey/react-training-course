@@ -668,3 +668,216 @@ body {
 .weather-app>p:not(.subtitle):not(.error-message) {
   color: #93c5fd;
 }
+
+.axios-container {
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  color: #1e293b;
+}
+
+.axios-container h2 {
+  font-size: 25px;
+  margin-bottom: 20px;
+  color: #0f172a;
+}
+
+.axios-container h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.axios-container p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* User details card */
+
+.axios-user-card {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid #2563eb;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+.axios-user-card p {
+  margin: 8px 0;
+}
+
+.axios-user-card strong {
+  color: #334155;
+}
+
+/* Create user section */
+
+.create-user {
+  margin-top: 30px;
+  padding: 25px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background-color: #f8fafc;
+}
+
+/* Input fields */
+
+.create-user input {
+  width: 100%;
+  padding: 13px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background-color: #ffffff;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+  color: #09090b;
+}
+
+.create-user input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.create-user input::placeholder {
+  color: #94a3b8;
+}
+
+/* Common button styles */
+
+.axios-container button {
+  padding: 12px 18px;
+  margin: 5px 8px 5px 0;
+  border: none;
+  border-radius: 7px;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.axios-container button:hover {
+  filter: brightness(0.9);
+  transform: translateY(-2px);
+}
+
+.axios-container button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Individual button colors */
+
+.axios-container .btn-create {
+  background-color: #16a34a;
+}
+
+.axios-container .btn-update {
+  background-color: #d97706;
+}
+
+.axios-container .btn-patch {
+  background-color: #7c3aed;
+}
+
+.axios-container .btn-delete {
+  background-color: #dc2626;
+}
+
+/* Error message */
+
+.error-message {
+  padding: 12px 15px;
+  background-color: #fef2f2;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+
+/* Loading message */
+
+.loading-message {
+  color: #2563eb;
+  font-weight: 600;
+  animation: pulse 1s infinite alternate;
+}
+
+
+/* Modal Background */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.65);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 15px;
+}
+
+/* Modal Box */
+.modal-content {
+  position: relative;
+  background: white;
+  width: 100%;
+  max-width: 500px;
+  max-height: 85vh;
+  overflow-y: auto;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+  animation: modalFadeIn 0.25s ease;
+}
+
+.modal-content h2 {
+  color: #2563eb;
+  margin-bottom: 20px;
+}
+
+.modal-content h3 {
+  margin-top: 20px;
+  color: #334155;
+}
+
+.modal-content p {
+  color: #475569;
+  margin: 10px 0;
+}
+
+/* Close Icon */
+.modal-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #fee2e2 !important;
+  color: #dc2626 !important;
+  font-size: 22px !important;
+  padding: 4px 12px !important;
+}
+
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .modal-content {
+    padding: 22px;
+  }
+}

@@ -13,9 +13,12 @@ import { useState, useEffect } from "react";
 // import CounterDisplay from "./components/CounterDisplay";
 // import CounterInfo from "./components/CounterInfo";
 // import OTPVerification from "./components/OTPVerification";
-import SearchBar from "./components/SearchBar";
-import WeatherCard from "./components/WeatherCard";
-import WeatherDetails from "./components/WeatherDetails";
+// import SearchBar from "./components/SearchBar";
+// import WeatherCard from "./components/WeatherCard";
+// import WeatherDetails from "./components/WeatherDetails";
+import AxiosPractice from "./components/AxiosPractice";
+
+
 
 
 // importing all the components we created in the components folder to use in the app.jsx file
@@ -147,7 +150,7 @@ function App() {
 
       {/* <OTPVerification /> */}
 
-      <div className="weather-app">
+      {/* <div className="weather-app">
         <h1>Weather Forecast</h1>
         <p className="subtitle">Discover the weather in your city</p>
 
@@ -173,7 +176,9 @@ function App() {
         <WeatherDetails 
         weather={weather} />
 
-      </div>
+      </div> */}
+
+      <AxiosPractice />
 
       {/* adding footer component */}
 

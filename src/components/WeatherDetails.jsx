@@ -1,4 +1,3 @@
-
 export default function WeatherDetails({ weather }) {
     if (!weather) {
         return (
