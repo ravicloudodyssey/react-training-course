@@ -1,8 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
+import { useNavigate } from 'react-router';
 
 const maxLength = 6// Maximum length of the OTP
 
 export default function OTPVerification() {
+
+    const navigate = useNavigate();
 
     const [otp, setOtp] = useState(Array(maxLength).fill('')); // State to hold the OTP digits one array stores all the digits of the OTP
     const inputRefs = useRef([]); // Ref to hold references to the input fields for OTP digits
@@ -58,13 +61,14 @@ export default function OTPVerification() {
 
     const handleVerify = () => {
         if (isCompleted) {
-           alert(`${otp.join('')} OTP entered successfully`); // Show an alert with the entered OTP
+            alert(`${otp.join('')} OTP entered successfully`); // Show an alert with the entered OTP
+            navigate('/otp-verified')  // this navigates the user to the otp verified pages when this orperation is done 
         }
     };
 
     useEffect(() => {
         if (isCompleted) {
-            console.log('OTP Entered:', otp.join('')); 
+            console.log('OTP Entered:', otp.join(''));
         }
     }, [isCompleted, otp]);  // whenever their is changes in the otp or isCompleted state, the useEffect will run and log the entered OTP to the console.
 
@@ -96,9 +100,9 @@ export default function OTPVerification() {
 
             <div className="otp-actions">
                 {/* onclick event calls the handleVerify function and !isCompleted makes the button disabled until all digits are entered */}
-                <button className="verify-btn" disabled={!isCompleted} onClick={handleVerify}> 
-                    Verify  
-                </button> 
+                <button className="verify-btn" disabled={!isCompleted} onClick={handleVerify}>
+                    Verify
+                </button>
                 {/* onclick event calls the handleReset function */}
                 <button className="reset-btn" onClick={handleReset}>
                     Reset
