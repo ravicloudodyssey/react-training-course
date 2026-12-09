@@ -2,7 +2,7 @@ import { useState, useRef, useEffect } from "react";
 
 
 function OTP() {
-    const [otp, setOtp] = useState(["", "", "", "", "", ""]);
+    const [otp, setOtp] = useState(Array(6).fill(""));
     const inputRefs = useRef([]);
     const verifyButtonRef = useRef(null);
 
@@ -23,7 +23,7 @@ function OTP() {
         updatedOTP[index] = value;
         setOtp(updatedOTP);
 
-        if (value !== "" && index < 5) {
+        if (value !== "" && index < otp.length - 1) {
             inputRefs.current[index + 1].focus();
         }
     }
@@ -43,7 +43,7 @@ function OTP() {
             inputRefs.current[index - 1].focus();
         }
 
-        if (e.key === "ArrowRight" && index < 5) {
+        if (e.key === "ArrowRight" && index < otp.length - 1) {
             inputRefs.current[index + 1].focus();
         }
     }
@@ -57,7 +57,7 @@ function OTP() {
 
         setOtp(pastedValue.split(""));
 
-        inputRefs.current[5].focus();
+        inputRefs.current[otp.length - 1].focus();
     };
 
     const handleSubmit = (e) => {
@@ -69,7 +69,7 @@ function OTP() {
     const handleReset = (e) => {
         e.preventDefault();
 
-        setOtp(["", "", "", "", "", ""]);
+        setOtp(Array(6).fill(""));
         inputRefs.current[0].focus();
     }
 
