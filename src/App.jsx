@@ -15,6 +15,7 @@ import WeatherApp from "./pages/WeatherApp";
 import NotFound from "./pages/NotFound";
 import OtpVerified from "./pages/OtpVerified";
 
+import ErrorBoundary from "./components/ErrorBoundary";
 
 
 // importing all the components we created in the components folder to use in the app.jsx file
@@ -26,7 +27,8 @@ function App() {
       {/* adding header component */}
 
       <Header />
-      <Routes>
+      <ErrorBoundary>
+        <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/props" element={<CounterParent />} />
         <Route path="/to-do-app" element={<Todo />} />
@@ -36,11 +38,8 @@ function App() {
         <Route path="/axios" element={<AxiosPractice />} />
         <Route path="/otp-verified" element={<OtpVerified />} />
         <Route path="*" element={<NotFound />} />
-
-
       </Routes>
-
-
+      </ErrorBoundary>
 
       {/* adding footer component */}
 

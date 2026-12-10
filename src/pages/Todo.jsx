@@ -1,4 +1,5 @@
 import { useState } from "react"
+import CrashComponent from "../components/CrashComponent";
 
 export default function Todo() {
 
@@ -71,6 +72,8 @@ export default function Todo() {
 
                 <button onClick={handleAddTask}>ADD Task</button>
             </div>
+
+             <CrashComponent />
 
             {/* To do Task List  */}
 
