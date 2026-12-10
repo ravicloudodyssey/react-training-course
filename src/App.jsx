@@ -2,20 +2,23 @@ import "./App.css";
 import "./Home.css"
 import "./Counter.css"
 import { Routes, Route } from "react-router";
+import { lazy, Suspense } from 'react';
+
 
 import Header from "./components/Header";
 import Footer from "./components/Footer";
-import AxiosPractice from "./components/AxiosPractice";
-import Home from "./pages/Home";
-import Todo from "./pages/Todo";
-import CounterParent from "./pages/PropsParent";
-import OTPVerification from "./pages/OTPVerification";
-import ContextApiUsage from "./pages/ContextApiUsage";
-import WeatherApp from "./pages/WeatherApp";
-import NotFound from "./pages/NotFound";
-import OtpVerified from "./pages/OtpVerified";
 
 import ErrorBoundary from "./components/ErrorBoundary";
+
+const Home = lazy(() => import('./pages/Home'));
+const Todo = lazy(() => import('./pages/Todo'));
+const CounterParent = lazy(() => import('./pages/PropsParent'));
+const OTPVerification = lazy(() => import('./pages/OTPVerification'));
+const ContextApiUsage = lazy(() => import('./pages/ContextApiUsage'));
+const WeatherApp = lazy(() => import('./pages/WeatherApp'));
+const NotFound = lazy(() => import('./pages/NotFound'));
+const OtpVerified = lazy(() => import('./pages/OtpVerified'));
+const AxiosPractice = lazy(() => import('./components/AxiosPractice'));
 
 
 // importing all the components we created in the components folder to use in the app.jsx file
@@ -28,6 +31,12 @@ function App() {
 
       <Header />
       <ErrorBoundary>
+        <Suspense fallback={<div className="loading-container">
+                <h2>Loading page...</h2>
+                <p>Please wait...</p>
+              </div>
+            }
+            >
         <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/props" element={<CounterParent />} />
@@ -39,6 +48,7 @@ function App() {
         <Route path="/otp-verified" element={<OtpVerified />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
+      </Suspense>
       </ErrorBoundary>
 
       {/* adding footer component */}
